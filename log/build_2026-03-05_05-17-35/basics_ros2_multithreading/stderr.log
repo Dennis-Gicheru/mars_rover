@@ -1,0 +1,4 @@
+[31mCMake Error at CMakeLists.txt:26 (install):
+  install TARGETS given target "function" which does not exist.
+
+[0m
